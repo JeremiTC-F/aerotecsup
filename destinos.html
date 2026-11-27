@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos | AEROTECSUP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="encabezado">
+        <div class="contenedor barra">
+            <a class="logo" href="index.html">AEROTECSUP</a>
+            <nav>
+                <ul class="menu">
+                    <li><a href="ofertas.html">OFERTAS</a></li>
+                    <li><a href="destinos.html">DESTINOS</a></li>
+                    <li><a href="soporte.html">SOPORTE</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <h1>MÁS DE 500 DESTINOS</h1>
+
+        <form class="buscador" action="resultados.html" onsubmit="return buscarDestino()">
+            <button type="submit" class="btn-buscar">Buscar</button>
+            <div class="campos">
+                <div>
+                    <label for="destino">Destino</label>
+                    <input type="text" id="destino" name="destino" placeholder="¿A dónde vas?">
+                </div>
+                <div>
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" name="fecha">
+                </div>
+                <div>
+                    <label for="personas">Personas</label>
+                    <select id="personas" name="personas">
+                        <option>1 adulto</option>
+                        <option selected>2 adultos</option>
+                        <option>3 adultos</option>
+                        <option>4 adultos</option>
+                    </select>
+                </div>
+            </div>
+        </form>
+
+        <h2>Los lugares favoritos de nuestros viajeros</h2>
+        <section class="cuadricula">
+            <a class="tarjeta" href="cusco.html">
+                <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=600&q=70" alt="Cusco, Perú">
+                <div class="tarjeta-texto">
+                    <strong>Cusco, Perú</strong>
+                    <small>Machu Picchu</small>
+                </div>
+            </a>
+            <a class="tarjeta" href="iquitos.html">
+                <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=600&q=70" alt="Iquitos, Perú">
+                <div class="tarjeta-texto">
+                    <strong>Iquitos, Perú</strong>
+                    <small>Reserva Pacaya Samiria</small>
+                </div>
+            </a>
+            <a class="tarjeta" href="piura.html">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="Piura, Perú">
+                <div class="tarjeta-texto">
+                    <strong>Piura, Perú</strong>
+                    <small>Máncora</small>
+                </div>
+            </a>
+            <a class="tarjeta" href="paris.html">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=70" alt="Torre Eiffel, Francia">
+                <div class="tarjeta-texto">
+                    <strong>Torre Eiffel, Francia</strong>
+                    <small>París</small>
+                </div>
+            </a>
+            <a class="tarjeta" href="puntacana.html">
+                <img src="https://images.unsplash.com/photo-1552074284-5e88ef1aef18?auto=format&fit=crop&w=600&q=70" alt="Punta Cana, RD">
+                <div class="tarjeta-texto">
+                    <strong>Punta Cana, RD</strong>
+                    <small>Punta Cana Beach</small>
+                </div>
+            </a>
+            <a class="tarjeta" href="miami.html">
+                <img src="https://images.unsplash.com/photo-1506966953602-c20cc11f75e3?auto=format&fit=crop&w=600&q=70" alt="Miami, EEUU">
+                <div class="tarjeta-texto">
+                    <strong>Miami, EEUU</strong>
+                    <small>City</small>
+                </div>
+            </a>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="pie-columnas">
+                <section>
+                    <h4>Contáctanos</h4>
+                    <p>973 546 230<br>987 546 082<br>926 956 601<br>soporte@aerotecsup.pe<br>Av. Principal 123, Lima, Perú<br>Lunes a sábado, 9:00 a 18:00</p>
+                </section>
+                <section>
+                    <h4>Nosotros</h4>
+                    <ul>
+                        <li><a href="index.html">Quiénes somos</a></li>
+                        <li><a href="soporte.html">Guía de usuario</a></li>
+                        <li><a href="ofertas.html">Ofertas</a></li>
+                        <li><a href="soporte.html">Soporte</a></li>
+                    </ul>
+                </section>
+                <section>
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="legal.html">Términos y condiciones</a></li>
+                        <li><a href="legal.html">Política de privacidad</a></li>
+                        <li><a href="legal.html">Política de cookies</a></li>
+                        <li><a href="legal.html">Libro de reclamaciones</a></li>
+                    </ul>
+                </section>
+                <section>
+                    <h4>Métodos de pago</h4>
+                    <p class="pagos">BBVA &nbsp; VISA</p>
+                    <h4>Síguenos</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </section>
+            </div>
+            <div class="derechos">
+                <p><strong>© 2026 AEROTECSUP S.A.C. Todos los derechos reservados.</strong></p>
+                <p>RUC 20000000000. Agencia de viajes y turismo registrada ante DIRCETUR. Pagos protegidos con conexión segura (HTTPS).</p>
+                <p>Precios en soles (S/). Incluyen IGV, sujetos a disponibilidad y a cambios sin previo aviso.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
