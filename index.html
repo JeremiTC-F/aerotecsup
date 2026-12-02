@@ -9,18 +9,24 @@
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    <header class="encabezado">
-        <div class="contenedor barra">
-            <a class="logo" href="index.html">AEROTECSUP</a>
-            <nav>
-                <ul class="menu">
-                    <li><a href="ofertas.html">OFERTAS</a></li>
-                    <li><a href="destinos.html">DESTINOS</a></li>
-                    <li><a href="soporte.html">SOPORTE</a></li>
+    <nav class="navbar navbar-expand-md navbar-dark encabezado">
+        <div class="container">
+            <a class="navbar-brand logo" href="index.html">AEROTECSUP</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto align-items-md-center">
+                    <li class="nav-item"><a class="nav-link" href="ofertas.html">OFERTAS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinos.html">DESTINOS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="soporte.html">SOPORTE</a></li>
+                    <li class="nav-item">
+                        <button class="btn btn-warning btn-sm ms-md-3 my-2 my-md-0" type="button" data-bs-toggle="modal" data-bs-target="#modalCarrito">🛒 Carrito (<span id="cantidadCarrito">0</span>)</button>
+                    </li>
                 </ul>
-            </nav>
+            </div>
         </div>
-    </header>
+    </nav>
 
     <main class="contenedor">
         <section class="portada">
@@ -145,6 +151,25 @@
             </div>
         </div>
     </footer>
+
+    <div class="modal fade" id="modalCarrito" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">🛒 Mis pedidos</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul id="listaCarrito" class="list-group"></ul>
+                    <p class="text-end fw-bold mt-3 mb-0">Total: <span id="totalCarrito">S/0</span></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-danger" onclick="vaciarCarrito()">Vaciar carrito</button>
+                    <button type="button" class="btn btn-primary" onclick="finalizarPedido()">Finalizar pedido</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>

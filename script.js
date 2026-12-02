@@ -55,3 +55,57 @@ function enviarMensaje() {
 function despedida() {
     alert("¡Gracias por viajar con " + empresa + "!");
 }
+
+function agregarCarrito(nombre, precio) {
+    let lista = localStorage.getItem("lista");
+    let total = localStorage.getItem("total");
+    let cantidad = localStorage.getItem("cantidad");
+    if (lista == null) {
+        lista = "";
+        total = 0;
+        cantidad = 0;
+    }
+    lista = lista + '<li class="list-group-item d-flex justify-content-between"><span>' + nombre + '</span><strong>S/' + precio + '</strong></li>';
+    total = Number(total) + precio;
+    cantidad = Number(cantidad) + 1;
+    localStorage.setItem("lista", lista);
+    localStorage.setItem("total", total);
+    localStorage.setItem("cantidad", cantidad);
+    mostrarCarrito();
+    alert(nombre + " se agregó a tu carrito.");
+}
+
+function mostrarCarrito() {
+    let lista = localStorage.getItem("lista");
+    let total = localStorage.getItem("total");
+    let cantidad = localStorage.getItem("cantidad");
+    if (lista == null || lista == "") {
+        document.getElementById("listaCarrito").innerHTML = '<li class="list-group-item">Tu carrito está vacío.</li>';
+        document.getElementById("totalCarrito").textContent = "S/0";
+        document.getElementById("cantidadCarrito").textContent = 0;
+    } else {
+        document.getElementById("listaCarrito").innerHTML = lista;
+        document.getElementById("totalCarrito").textContent = "S/" + total;
+        document.getElementById("cantidadCarrito").textContent = cantidad;
+    }
+}
+
+function vaciarCarrito() {
+    localStorage.removeItem("lista");
+    localStorage.removeItem("total");
+    localStorage.removeItem("cantidad");
+    mostrarCarrito();
+}
+
+function finalizarPedido() {
+    let cantidad = localStorage.getItem("cantidad");
+    let total = localStorage.getItem("total");
+    if (cantidad == null) {
+        alert("Tu carrito está vacío. Agrega un destino primero.");
+    } else {
+        alert("¡Pedido recibido! " + cantidad + " viaje(s) por un total de S/" + total + ". Te enviaremos los detalles a tu correo.");
+        vaciarCarrito();
+    }
+}
+
+mostrarCarrito();

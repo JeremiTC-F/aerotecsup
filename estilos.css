@@ -80,30 +80,47 @@ main {
     background-color: #2b4c8c;
 }
 
-.barra {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    height: 56px;
-}
-
 .logo, .logo:hover {
     color: white;
-    font-size: 17px;
+    font-size: 19px;
     font-weight: 800;
     font-style: italic;
     text-decoration: none;
 }
 
-.menu {
-    display: flex;
-    list-style: none;
-    gap: 12px;
+.encabezado .nav-link {
+    color: white;
+    font-size: 14px;
+    text-decoration: underline;
 }
 
-.menu a, .menu a:hover {
+.encabezado .nav-link:hover {
+    color: #f7c6cc;
+}
+
+.enlace-tarjeta {
+    display: block;
+    text-decoration: none;
+}
+
+.btn-carrito {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background-color: #ee8c95;
     color: white;
-    font-size: 11px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn-carrito:hover {
+    background-color: #2b4c8c;
+}
+
+.boton.boton-carrito {
+    background-color: #ee8c95;
 }
 
 .portada {
@@ -283,9 +300,10 @@ input, select, textarea {
     cursor: pointer;
 }
 
-.boton {
+.boton, .boton:hover {
     display: block;
     width: 100%;
+    text-decoration: none;
     margin-top: 18px;
     padding: 12px;
     background-color: #2b4c8c;
@@ -423,20 +441,6 @@ details p {
     margin-bottom: 5px;
 }
 
-@media (min-width: 380px) {
-    .logo {
-        font-size: 19px;
-    }
-
-    .menu {
-        gap: 16px;
-    }
-
-    .menu a {
-        font-size: 12px;
-    }
-}
-
 @media (min-width: 600px) {
     .una-columna {
         grid-template-columns: 1fr 1fr;
@@ -454,20 +458,8 @@ details p {
         font-size: 32px;
     }
 
-    .barra {
-        height: 64px;
-    }
-
     .logo {
         font-size: 24px;
-    }
-
-    .menu {
-        gap: 30px;
-    }
-
-    .menu a {
-        font-size: 14px;
     }
 
     .portada h1 {
